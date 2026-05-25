@@ -1,0 +1,13 @@
+========= OSINT SCOUT =========
+
+1. Username Search
+2. Domain Lookup
+3. Email Analysis
+
+Enter Choice: 1
+
+Enter Username: johndoe
+
+[FOUND] GitHub: https://github.com/johndoe
+[NOT FOUND] Instagram
+[FOUND] Reddit: https://reddit.com/user/johndoe
